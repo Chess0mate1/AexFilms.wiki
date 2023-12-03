@@ -49,4 +49,4 @@ Merge into `develop`.
 
 ---
 
-This is an overview of the coding styles. Examples of using styles can be found in this [project](https://github.com/Chess0mate1/AexFilms)
+This is an overview of the coding styles. Examples of using styles can be found in [this project](https://github.com/Chess0mate1/AexFilms)
