@@ -40,7 +40,7 @@
 
 - ``Entities (Models)``: Represent data templates for storage.
 - ``Factories``: For conveyor creation of new instances (DbContext) and optimization of the same (Entities).
-- ``Repositories**: Abstract from a specific type of storage, and separate responsibilities (one query = one repository).
+- ``Repositories``: Abstract from a specific type of storage, and separate responsibilities (one query = one repository).
 - ``Filters``: For convenient transfer of complex data in a query.
 - ``Contexts``: Contains implementations for specific databases.
 - ``Resolvers``: Resolve necessary types with configuration consideration, e.g., for the context.
