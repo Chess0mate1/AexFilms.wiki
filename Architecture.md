@@ -47,4 +47,4 @@
 
 ---
 
-This is an overview of the main components and structure of the AexFilms project. Detailed information about functionality, used technologies, etc., can be found in the source code and project documentation.
+This is an overview of the main components and structure. A more specific explanation of the purpose of all elements is available in the xml documentation for [this project](https://github.com/Chess0mate1/AexFilms )
