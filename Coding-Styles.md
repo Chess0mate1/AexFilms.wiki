@@ -1,4 +1,34 @@
-# Coding Style Conventions
+## Table of contents
+
+## **Order of Elements in a Type**
+
+In class, struct, or interface:
+
+1. `Const`
+2. `Field`
+3. `Constructor`
+4. `*Finalize(~destructor)` - Unmanaged code
+5. `Delegate`
+6. `Event`
+7. `Enum`
+8. `Properties`
+9. `Indexers`
+10. `Methods`
+11. `Types`
+
+2. **Accessibility Modifiers**
+   - `Public` - Full access
+   - `Internal` - Within the assembly
+   - `Protected Internal` - Within the assembly and derived from any assembly
+   - `Protected` - Derived from any assembly
+   - `Private Protected` - Derived classes only in the same assembly
+   - `Private` - Only within the class
+
+3. `Static`
+4. `Non-static`
+
+5. `Readonly`
+6. `Non-readonly`
 
 ## **Logic**
 Minimize the usage of conditional statements (`if`, `while`, `for`, and `switch`) by moving them into input data or helper methods.
