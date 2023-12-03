@@ -44,14 +44,14 @@ Initialized by the compiler.
 
 Mutable data initialized manually.
 
-### Class (Primary Constructor)
+## Class (Primary Constructor)
 
 IOC (ViewModel, Service, Repository), where there is no logic and often many parameters become fields.
 
-### Class (Regular Constructor)
+## Class (Regular Constructor)
 
 XAML code-behind (App, Shell, Page, View), where mandatory logic is in the constructor.
 
 ---
 
-This is an overview of the main components and structure of the AexFilms project. Detailed information about functionality, used technologies, etc., can be found in the source code and project documentation.
+This is an overview of the coding styles. Examples of using styles can be found in this [project](https://github.com/Chess0mate1/AexFilms)
