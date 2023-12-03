@@ -68,4 +68,7 @@ IOC (ViewModel, Service, Repository), where there is no logic and often many par
 ### Class (Regular Constructor)
 
 XAML code-behind (App, Shell, Page, View), where mandatory logic is in the constructor.
-`
+
+---
+
+This is an overview of the main components and structure of the AexFilms project. Detailed information about functionality, used technologies, etc., can be found in the source code and project documentation.
