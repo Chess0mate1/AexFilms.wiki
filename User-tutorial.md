@@ -1,5 +1,3 @@
-# User Tutorial
-
 ## How to Install?
 
 1. Visit the [release page](https://github.com/Chess0mate1/AexFilms/releases/tag/v1.0.0-alpha).
