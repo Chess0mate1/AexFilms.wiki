@@ -1,4 +1,4 @@
-# AexFilms Project Documentation
+## Table of contents
 
 1. [**Diagram Snapshot**](#diagram-snapshot)
 2. [**MVVM Architecture**](#mvvm-architecture)
