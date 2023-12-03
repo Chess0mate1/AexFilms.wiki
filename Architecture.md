@@ -1,12 +1,12 @@
-# **Diagram Snapshot**
+## **Diagram Snapshot**
 
 <img src="https://github.com/Chess0mate1/AexFilms/assets/48524943/390b6142-2863-4bd9-bd72-77da99c03323" 
      alt="aexfilms_v1.0.0-alpha" 
      width="500">
 
-# **MVVM Architecture**
+## **MVVM Architecture**
 
-## **AexFilms.View**
+### **AexFilms.View**
 
 - ``MauiProgram``: Contains service setup for view models, handles errors occurring before application load.
 - ``App.xaml``: Includes resource dictionaries.
@@ -20,13 +20,13 @@
 - ``Platforms``: Contains platform-specific code, including appearance configuration and build optimization.
 - ``Resources``: Additional styles besides default resources.
 
-## **AexFilms.ViewModel**
+### **AexFilms.ViewModel**
 
 - ``View Models``: Used for validation, message exchange, and making requests to AexFilms.DataAccess.
 - ``Messages``: Store transmitted data, exist for updated and deleted filters.
 - ``Filters``: Contain data for display, storing values, and resetting them.
 
-## **AexFilms.Data**
+### **AexFilms.Data**
 
 - ``Entities (Models)``: Represent data templates for storage.
 - ``Factories``: For conveyor creation of new instances (DbContext) and optimization of the same (Entities).
@@ -37,11 +37,11 @@
 - ``AppSettings Sections``: Represent data from appsettings.json.
 - ``Resources``: Contain data needed for runtime loading.
 
-## **AexFilms.Core**
+### **AexFilms.Core**
 
 - ``Constants for Error Messages``: For users and loggers.
 
-## **AexFilms.UnitTesting**
+### **AexFilms.UnitTesting**
 
 - **Tests all projects with stress on full logic.**
 
