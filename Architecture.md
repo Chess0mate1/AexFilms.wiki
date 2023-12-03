@@ -23,7 +23,7 @@
 ### **AexFilms.ViewModel**
 
 - ``View Models``: Used for validation, message exchange, and making requests to AexFilms.DataAccess.
-- ``Messages``: Store transmitted data, exist for updated and deleted filters.
+- ``Messages``: Store transmitted data, exist for updated and reset filters.
 - ``Filters``: Contain data for display, storing values, and resetting them.
 
 ### **AexFilms.Data**
@@ -32,18 +32,18 @@
 - ``Factories``: For conveyor creation of new instances (DbContext) and optimization of the same (Entities).
 - ``Repositories``: Abstract from a specific type of storage, and separate responsibilities (one query = one repository).
 - ``Filters``: For convenient transfer of complex data in a query.
-- ``Contexts``: Contains implementations for specific databases.
+- ``Contexts``: contains DB implementations of specific models.
 - ``Resolvers``: Resolve necessary types with configuration consideration, e.g., for the context.
 - ``AppSettings Sections``: Represent data from appsettings.json.
 - ``Resources``: Contain data needed for runtime loading.
 
 ### **AexFilms.Core**
 
-- ``Constants for Error Messages``: For users and loggers.
+- ``Error message constants``: For users and loggers.
 
 ### **AexFilms.UnitTesting**
 
-- **Tests all projects with stress on full logic.**
+- **Tests all projects with types containing logic.**
 
 ---
 
