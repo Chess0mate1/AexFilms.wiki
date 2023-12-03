@@ -7,7 +7,7 @@
 
 1. Navigate to the filters page.
 2. Choose the desired filters.
-3. Return to the movies page.
+3. Return to the films page.
 4. If the films include all the specified filters, they will be displayed. Otherwise, you'll receive a message that nothing was found.
 
 ## Visual Demonstration
