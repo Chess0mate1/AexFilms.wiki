@@ -32,25 +32,20 @@ Merge into `develop`.
 
 ## Type Initialization Conventions
 
-### Record (Properties)
+### Record (immutable data)
 
-Immutable data initialized manually.
+- `Properties`: initialized manually.
 
-### Record (Primary Constructor)
+- `Primary Constructor`: initialized by the compiler.
 
-Initialized by the compiler.
 
-### Class (Properties)
+### Class (mutable data)
 
-Mutable data initialized manually.
+- `Properties`: initialized manually.
 
-### Class (Primary Constructor)
+- `Primary Constructor`: IOC (ViewModel, Service, Repository), where there is no logic and often many parameters become fields.
 
-IOC (ViewModel, Service, Repository), where there is no logic and often many parameters become fields.
-
-### Class (Regular Constructor)
-
-XAML code-behind (App, Shell, Page, View), where mandatory logic is in the constructor.
+- `Primary Constructor`: XAML code-behind (App, Shell, Page, View), where mandatory logic is in the constructor
 
 ---
 
