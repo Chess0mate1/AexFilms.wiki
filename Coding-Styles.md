@@ -68,4 +68,3 @@ IOC (ViewModel, Service, Repository), where there is no logic and often many par
 ### Class (Regular Constructor)
 
 XAML code-behind (App, Shell, Page, View), where mandatory logic is in the constructor.
-```
