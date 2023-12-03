@@ -1,72 +1,71 @@
-## Table of contents
+# Code Style Conventions
 
-## **Order of Elements in a Type**
+1. [**Element Order in Type**](#element-order-in-type)
+   - [**Link**](#link)
+2. [**Testing Conventions**](#testing-conventions)
+   - [**Link**](#link-1)
+3. [**Git Conventions**](#git-conventions)
+   - [**Branches**](#branches)
+   - [**Tags**](#tags)
+   - [**Examples**](#examples)
+4. [**Type Initialization Conventions**](#type-initialization-conventions)
+   - [**Record (Properties)**](#record-properties)
+   - [**Record (Primary Constructor)**](#record-primary-constructor)
+   - [**Class (Properties)**](#class-properties)
+   - [**Class (Primary Constructor)**](#class-primary-constructor)
+   - [**Class (Regular Constructor)**](#class-regular-constructor)
 
-In class, struct, or interface:
+## Element Order in Type
 
-1. `Const`
-2. `Field`
-3. `Constructor`
-4. `*Finalize(~destructor)` - Unmanaged code
-5. `Delegate`
-6. `Event`
-7. `Enum`
-8. `Properties`
-9. `Indexers`
-10. `Methods`
-11. `Types`
+According to the answer: [Stack Overflow](https://stackoverflow.com/a/310967)
 
-2. **Accessibility Modifiers**
-   - `Public` - Full access
-   - `Internal` - Within the assembly
-   - `Protected Internal` - Within the assembly and derived from any assembly
-   - `Protected` - Derived from any assembly
-   - `Private Protected` - Derived classes only in the same assembly
-   - `Private` - Only within the class
+## Testing Conventions
 
-3. `Static`
-4. `Non-static`
+According to the answer: [Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices)
 
-5. `Readonly`
-6. `Non-readonly`
+## Git Conventions
 
-## **Logic**
-Minimize the usage of conditional statements (`if`, `while`, `for`, and `switch`) by moving them into input data or helper methods.
+### Branches
 
-## **Initialization**
-Prefer xUnit's constructor (`Setup` for NUnit) over helper methods.
-
-## **Private Methods**
-Test private methods through public methods.
-
-## **Git Conventions**
-### **Branches**
 - `master`
 - `develop`
 
-### **Tags**
-- `Feature`
-- `Revert`
-- `Docs`
-- `Refactoring`
-- `Test`
-- `Style`
-- `Fix`
+### Tags
 
-### **Examples**
-- `#123-feature-add_new_location_support/#123 add initialize data`
-- `#452-fix-wrong_email/#452 add validation rule`
+- `feature`
+- `revert`
+- `docs`
+- `refactoring`
+- `test`
+- `style`
+- `fix`
 
-### **Merging**
-Perform merging into the `develop` branch.
+### Examples
 
-## **Initialization Conventions in Types**
-### **Record (Properties)**
-- Manually initialize immutable data.
-### **Record (Primary Constructor)**
-- Compiler initializes data.
-### **Class (Properties)**
-- Manually initialize mutable data.
-### **Class (Primary Constructor)**
-- IoC (ViewModel, Service, Repository) where there is no logic and many parameters become fields.
-- XAML code-behind (App, Shell, Page, View) where mandatory logic is in the constructor.
+- `#123-feature-add_new_location_support`: Add initialize data.
+- `#452-fix-wrong_email`: Add validation rule.
+
+Merge into `develop`.
+
+## Type Initialization Conventions
+
+### Record (Properties)
+
+Immutable data initialized manually.
+
+### Record (Primary Constructor)
+
+Initialized by the compiler.
+
+### Class (Properties)
+
+Mutable data initialized manually.
+
+### Class (Primary Constructor)
+
+IOC (ViewModel, Service, Repository), where there is no logic and often many parameters become fields.
+
+### Class (Regular Constructor)
+
+XAML code-behind (App, Shell, Page, View), where mandatory logic is in the constructor.
+```
